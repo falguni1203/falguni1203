@@ -1,16 +1,38 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**falguni1203/falguni1203** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Falguni 👋
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Aspiring+HPC+Engineer;Linux+%26+Cloud+Enthusiast;Python+%26+Bash+Learner;AI+Infrastructure+Explorer" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## About Me
+
+- Information Technology Graduate
+- Interested in HPC Engineering
+- Learning Linux and Cloud Computing
+- Exploring AI and Machine Learning
+- Building infrastructure automation projects
+
+## Technical Skills
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,bash,linux,ubuntu,docker,git,github,postgres,flask,aws" />
+
+## My Main Project
+
+### AI-Driven Hybrid Cluster Monitoring and Automated Troubleshooting System
+
+Building my own infrastructure monitoring and
+automated troubleshooting platform.
+
+## Currently Learning
+
+- Linux Administration
+- High Performance Computing
+- Parallel Programming
+- Cloud Computing
+- Python and Machine Learning
+
+## Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/falguni-deshmukh-08a13b435/
