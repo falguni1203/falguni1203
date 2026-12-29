@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/profile-banner.svg" alt="Falguni Deshmukh | HPC and Cloud Infrastructure" width="100%"></p>
+
 <h1 align="center">Hi, I'm Falguni Deshmukh 👋</h1>
 <h3 align="center">C-DAC HPC-AI Student | IT Support | Linux & Cloud Infrastructure</h3>
 
